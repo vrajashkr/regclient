@@ -1,4 +1,4 @@
-module github.com/regclient/regclient
+module github.com/vrajashkr/regclient
 
 go 1.24.0
 
